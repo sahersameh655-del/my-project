@@ -1,0 +1,278 @@
+/* GLOBAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #0d0d0f;
+    color: #e0e0e0;
+}
+
+/* NAVBAR */
+nav {
+    width: 100%;
+    background: #131317;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 0 10px #000;
+}
+
+nav .logo {
+    font-size: 28px;
+    color: #8e44ff;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #d2d2d2;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #8e44ff;
+    text-shadow: 0 0 8px #8e44ff;
+}
+
+/* HEADER */
+header {
+    padding: 120px 0 70px;
+    text-align: center;
+    background: #111118;
+    border-bottom: 2px solid #8e44ff55;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #8e44ff;
+    box-shadow: 0 0 20px #8e44ff;
+}
+
+.title {
+    font-size: 45px;
+    margin-top: 15px;
+    color: #b38cff;
+}
+
+.subtitle {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* SECTIONS */
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+h2 {
+    font-size: 34px;
+    color: #b38cff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* ABOUT */
+.about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* SKILLS */
+.skills {
+    background: #12121a;
+    padding: 60px 0;
+}
+
+.skill-box {
+    margin: 25px 0;
+}
+
+.skill-box span {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.bar {
+    width: 100%;
+    background: #333;
+    height: 12px;
+    border-radius: 5px;
+    margin: 8px 0;
+}
+
+.fill {
+    height: 100%;
+    border-radius: 5px;
+    animation: grow 2s ease;
+}
+
+/* NEON SKILL COLORS */
+.html {
+    width: 95%;
+    background: #ff3e3e;
+    box-shadow: 0 0 10px #ff3e3e;
+}
+
+.css {
+    width: 88%;
+    background: #2e9eff;
+    box-shadow: 0 0 10px #2e9eff;
+}
+
+.js {
+    width: 77%;
+    background: #f4d03f;
+    box-shadow: 0 0 10px #f4d03f;
+}
+
+.percent {
+    font-size: 15px;
+    font-weight: bold;
+    opacity: 0.8;
+}
+
+/* PROJECTS */
+.projects {
+    background: #0f0f14;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.project-card {
+    background: #1a1a22;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    border: 1px solid #8e44ff33;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #8e44ff;
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #c5a4ff;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px 20px;
+    background: #8e44ff;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a770ff;
+}
+
+/* FOOTER */
+footer {
+    background: #131317;
+    color: #888;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* ANIMATIONS */
+@keyframes grow {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 100%;
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 650px) {
+    nav ul {
+        display: none;
+    }
+
+    .title {
+        font-size: 32px;
+    }
+
+    .profile-img {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+
+
+h2 {
+text-align: center;
+margin: 0 0 12px 0;
+}
+
+
+.info {
+margin: 16px 0;
+line-height: 1.8;
+}
+
+
+.contact {
+margin-top: 20px;
+}
+
+
+.contact a {
+display: block;
+padding: 10px;
+margin: 8px 0;
+background: #007bff;
+color: #fff;
+text-align: center;
+text-decoration: none;
+border-radius: 8px;
+}
+
+
+.contact a:hover {
+transform: translateY(-2px);
+}
+
+
